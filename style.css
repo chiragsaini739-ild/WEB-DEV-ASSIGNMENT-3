@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+}
+
+header {
+    width: 100%;
+    padding: 20px 40px;
+    background: #1e3fa1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    color: white;
+    font-size: 24px;
+}
+
+nav a {
+    margin-left: 25px;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.2s;
+}
+nav a:hover {
+    color: rgb(0, 255, 191);
+    letter-spacing: 1px;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px;
+}
+
+.hero-text h1 {
+    font-size: 40px;
+}
+
+.hero-text p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+@keyframes rainbow {
+    0% { color: red; }
+    15% { color: orange; }
+    30% { color: yellow; }
+    45% { color: green; }
+    60% { color: cyan; }
+    75% { color: blue; }
+    100% { color: violet; }
+}
+
+.rainbow-text {
+    animation: rainbow 3s linear infinite;
+    font-weight: 900;
+}
+
+.hero-img img {
+    width: 230px;
+}
+
+.about {
+    padding: 50px ;
+}
+.skills {
+    padding: 50px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.skill-card {
+    background: #1e3fa1;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 15px;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    box-shadow:0px 2px 10px rgb(119, 0, 255);
+}
+
+.project {
+    background-color: #f9f9f9;
+    border: 1px solid #ccc;
+    margin: 15px auto;
+    width: 70%;
+    padding: 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+.project:hover {
+    background-color: #eef5ff;
+    box-shadow: 0 0 10px #004aad;
+}
+
+form {
+    width: 70%;
+    margin: auto;
+    text-align: left;
+    border: 2px solid #004aad;
+    padding: 50px;
+    border-radius: 8px;
+    background-color: #fff;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #004aad;
+    border-radius: 5px;
+}
+
+button {
+    margin-top: 15px;
+    background-color: #004aad;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #004aad;
+}
+
+footer {
+    background-color: #004aad;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.back-to-top {
+    color: white;
+    text-decoration: none;
+    background-color: #004aad;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+.back-to-top:hover {
+    color:rgb(0, 255, 191);
+}
